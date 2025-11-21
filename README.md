@@ -96,14 +96,4 @@ print("Prediction:", prediction[0])
 
 ---
 ```
-## 👤 Developer
-
-**Umesh Kumar**  
-
-- B.Tech in Information Technology (2023–2027) at IIIT Bhopal  
-- Email: umeshwadhwa11@gmail.com
-- Phone: +91 7719404884
-- GitHub: [https://github.com/wadhwaumeshzira](https://github.com/wadhwaumeshzira)  
-
-> This project is developed as part of my hands-on experience in machine learning and natural language processing projects.  
-> It demonstrates building a practical SMS spam classifier using Python, scikit-learn, and NLP techniques.
+.
